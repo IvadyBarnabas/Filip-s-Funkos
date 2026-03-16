@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <title>OnlyFunkos - Termékek</title>
 <link rel="stylesheet" href="styles.css">
+<script src="java.js"></script>
 </head>
 
 <body>
@@ -32,68 +33,97 @@ Only<span>Funkos</span>
 
 <section class="product-grid">
 
-<div class="product">
+<div class="product" onclick="openProduct(
+'Friendly Neighborhood Spider-Man Funko POP! Vinyl figura Proto Suit Spider-Man 9 cm',
+'kepek/FNSM.webp',
+'6 990 Ft',
+'Raktáron',
+'Friendly Neighborhood Spider-Man sorozatból származó Funko POP figura. Magassága 9 cm, vinyl anyagból készült.'
+)">
 
     <img src="kepek/FNSM.webp">
 
     <h3>Friendly Neighborhood Spider-Man Funko POP! Vinyl figura Proto Suit Spider-Man 9 cm</h3>
 
-    <p class="price">6 990 Ft</p>
-
     <p class="stock available">Raktáron</p>
 
-    <button>Kosárba</button>
+    <div class="infos">
+        <p class="price">6 990 Ft</p>
+        <button>Kosárba</button>
+    </div>
 
 </div>
 
-
-<div class="product">
+<div class="product" onclick="openProduct(
+'Funko POP figura Transformers Generation 1 Optimus Prime',
+'kepek/optimusprime.webp',
+'6 990 Ft',
+'Raktáron',
+'Funko POP figura Transformers Generation 1 Optimus Prime. Magassága 9 cm, vinyl anyagból készült.'
+)">
 
     <img src="kepek/optimusprime.webp">
-
     <h3>Funko POP figura Transformers Generation 1 Optimus Prime</h3>
-
-    <p class="price">6 990 Ft</p>
-
     <p class="stock available">Raktáron</p>
-
-    <button>Kosárba</button>
-
+    <div class="infos">
+        <p class="price">6 990 Ft</p>
+        <button>Kosárba</button>
+    </div>
 </div>
 
-
-<div class="product">
-
-<img src="kepek/harleyquinn.webp">
-
-<h3>Funko POP figura DC Comics Suicide Squad Isekai Harley Quinn</h3>
-
-<p class="price">6 990 Ft</p>
-
-<p class="stock unavailable">Nincs raktáron</p>
-
-<button disabled>Kosárba</button>
-
+<div class="product" onclick="openProduct(
+'Funko POP figura DC Comics Suicide Squad Isekai Harley Quinn',
+'kepek/harleyquinn.webp',
+'6 990 Ft',
+'Raktáron',
+'Funko POP figura DC Comics Suicide Squad Isekai Harley Quinn. Magassága 9 cm, vinyl anyagból készült.'
+)">
+    <img src="kepek/harleyquinn.webp">
+    <h3>Funko POP figura DC Comics Suicide Squad Isekai Harley Quinn</h3>
+    <p class="stock available">Raktáron</p>
+    <div class="infos">
+        <p class="price">6 990 Ft</p>
+        <button>Kosárba</button>
+    </div>
 </div>
 
-
-<div class="product">
-
-<img src="kepek/kuromi.webp">
-
-<h3>Funko POP figura Sanrio Hello Kitty Kuromi</h3>
-
-<p class="price">6 990 Ft</p>
-
-<p class="stock available">Raktáron</p>
-
-<button>Kosárba</button>
-
+<div class="product" onclick="openProduct(
+'Funko POP figura Sanrio Hello Kitty Kuromi',
+'kepek/kuromi.webp',
+'6 990 Ft',
+'Raktáron',
+'Funko POP figura Sanrio Hello Kitty Kuromi. Magassága 9 cm, vinyl anyagból készült.'
+)">
+    <img src="kepek/kuromi.webp">
+    <h3>Funko POP figura Sanrio Hello Kitty Kuromi</h3>
+    <p class="stock available">Raktáron</p>
+        <div class="infos">
+            <p class="price">6 990 Ft</p>
+            <button>Kosárba</button>
+        </div>
 </div>
 
 </section>
 
+<div id="productModal" class="modal">
 
+    <div class="modal-content">
+
+        <span class="close" onclick="closeProduct()">✖</span>
+
+        <img id="modalImg">
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDesc"></p>
+
+        <p><b>Ár:</b> <span id="modalPrice"></span></p>
+
+        <p><b>Készlet:</b> <span id="modalStock"></span></p>
+
+    </div>
+
+</div>
 <footer>
 
 <p>© 2026 OnlyFunkos</p>
